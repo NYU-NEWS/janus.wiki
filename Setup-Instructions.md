@@ -1,0 +1,25 @@
+This project was tested using ubuntu 14.04 and Python version 2.7.11
+###System Setup
+The following system packages are required to run the project:
+
+###Python Setup
+Install from source or using the [pyenv](https://github.com/yyuu/pyenv) tool. It's not recommended to use your system python.
+
+The python dependencies are listed in the requirements.txt file at the root of the project. To install, make sure that [setuptools](https://pypi.python.org/pypi/setuptools), [virtualenv](https://pypi.python.org/pypi/virtualenv), and [pip](https://pypi.python.org/pypi/pip) are installed in your python environment. The pyenv tool listed above will automatically install these for each python version.
+
+Once the tools above are installed, run the commands below from the root of the project to setup the environment for the application:
+    pyenv local 2.7.11
+    virtualenv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+
+Activate the virtualenv before running commands: 
+    source .venv/bin/activate
+
+Or alternatively, run using the python in the virtualenv:
+    .venv/bin/python <file>
+
+fabfile.py contains commands to deploy to ec2, and manage instances. List available commands with:
+    fab -l
+
+
