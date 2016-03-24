@@ -26,4 +26,9 @@ fabfile.py contains commands to deploy to ec2, and manage instances. List availa
 
     fab -l
 
+The primary command to deploy is the fabric task 'deploy_all'. View this tasks' arguments with:
+    
+    fab -d deploy_all
+
+
 
