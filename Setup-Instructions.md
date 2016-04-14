@@ -34,5 +34,7 @@ An example command line is:
 
     fab deploy_all:regions=us-west-2:eu-west-1:ap-northeast-2,servers_per_region=5:4:4,instance_type=c4.large
 
+Test connectivity with:
 
+    fab ec2.set_instance_roles cluster.ping
 
