@@ -38,3 +38,7 @@ Test connectivity with:
 
     fab ec2.set_instance_roles cluster.ping
 
+If there are problems accessing the ~/janus dir then mount it on all servers with:
+
+    fab ec2.set_instance_roles cluster.mount_nfs
+
