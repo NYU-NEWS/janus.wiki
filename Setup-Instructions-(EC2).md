@@ -1,6 +1,13 @@
 This project was tested using ubuntu 14.04 and Python version 2.7.11
+
+###EC2 setup
+Mare sure generate usable aws credentials.
+[link1](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-using-examples)
+[link2](http://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSGettingStartedGuide/AWSCredentials.html)
+
 ###System Setup
 The following system packages are required to run the project:
+TODO add later
 
 ###Python Setup
 Install from source or using the [pyenv](https://github.com/yyuu/pyenv) tool. It's not recommended to use your system python.
