@@ -37,7 +37,7 @@ Or alternatively, run using the python in the virtualenv:
 
     .venv/bin/python <file>
 
-###Create EC2 instances
+###Destroy EC2 instances
 
 fabfile.py contains commands to deploy to ec2, and manage instances. List available commands with:
 
@@ -63,3 +63,6 @@ If there are problems accessing the ~/janus dir then mount it on all servers wit
 
     fab ec2.set_instance_roles cluster.mount_nfs
 
+To kill all instances:
+
+    fab ec2.terminate_instances
