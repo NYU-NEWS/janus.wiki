@@ -37,7 +37,7 @@ Or alternatively, run using the python in the virtualenv:
 
     .venv/bin/python <file>
 
-###Destroy EC2 instances
+###Deploy EC2 instances
 
 fabfile.py contains commands to deploy to ec2, and manage instances. List available commands with:
 
