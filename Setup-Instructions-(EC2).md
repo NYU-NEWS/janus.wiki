@@ -1,7 +1,7 @@
 This project was tested using ubuntu 14.04 and Python version 2.7.11
 
 ###EC2 setup
-Make sure to add your ssh public key to the ec2 images.
+Add your ssh public key to the ec2 images.
 Then add these to ~/.ssh/config
 
     Host 52.*.*.* # ec2 ip ranges
@@ -9,7 +9,7 @@ Then add these to ~/.ssh/config
     Port 22
 
 
-Mare sure generate usable aws credentials.
+Generate usable aws credentials.
 [link1](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-using-examples)
 [link2](http://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSGettingStartedGuide/AWSCredentials.html)
 
