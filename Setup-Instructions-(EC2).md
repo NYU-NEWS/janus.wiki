@@ -63,6 +63,10 @@ If there are problems accessing the ~/janus dir then mount it on all servers wit
 
     fab ec2.set_instance_roles cluster.mount_nfs
 
+To list all instances:
+
+    fab ec2.set_instance_roles
+
 To kill all instances:
 
     fab ec2.terminate_instances
