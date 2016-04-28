@@ -47,9 +47,9 @@ The primary command to deploy is the fabric task 'deploy_all'. View this tasks' 
     
     fab -d deploy_all
 
-For example, this command line will create 10 t2.small instances in us-west-2 region.
+For example, this command line will create 20 t2.small instances in us-west-2 region.
 
-    fab deploy_all:regions=us-west-2,servers_per_region=10,instance_type=t2.small
+    fab deploy_all:regions=us-west-2,servers_per_region=20,instance_type=t2.small
 
 Another example command line is: 
 
