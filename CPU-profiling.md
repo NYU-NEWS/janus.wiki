@@ -1,3 +1,4 @@
+(Comment out the server kills in run.py if profiling distributed runs)
 
 Compile with google perf tools.
 ```
