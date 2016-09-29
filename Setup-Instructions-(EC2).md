@@ -7,7 +7,15 @@ Then add these to ~/.ssh/config
     Host 52.*.*.* # ec2 ip ranges
     User ubuntu
     Port 22
+    IdentitiesOnly yes
+    IdentityFile ~/.ssh/id_dsa
 
+
+    Host 54.*.*.* # ec2 ip ranges
+    User ubuntu
+    Port 22
+    IdentitiesOnly yes
+    IdentityFile ~/.ssh/id_dsa
 
 Generate usable aws credentials.
 [link1](http://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html#cli-using-examples)
