@@ -4,6 +4,12 @@ This project was tested using ubuntu 14.04 and Python version 2.7.11
 Add your ssh public key to the ec2 images.
 Then add these to ~/.ssh/config
 
+    Host 50.*.*.* # ec2 ip ranges
+    User ubuntu
+    Port 22
+    IdentitiesOnly yes
+    IdentityFile ~/.ssh/id_dsa
+
     Host 52.*.*.* # ec2 ip ranges
     User ubuntu
     Port 22
