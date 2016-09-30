@@ -3,6 +3,7 @@ This project was tested using ubuntu 14.04 and Python version 2.7.11
 ###EC2 setup
 Add your ssh public key to the ec2 images.
 Then add these to ~/.ssh/config
+(check here[https://ip-ranges.amazonaws.com/ip-ranges.json] for EC2 ip ranges)
 
     Host 50.*.*.* # ec2 ip ranges
     User ubuntu
