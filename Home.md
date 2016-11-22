@@ -6,5 +6,5 @@ How to run a distributed test, check [[here|Distributed Run]]. (TODO)
 
 How to deploy this on EC2, find tips [[here|Setup Instructions (EC2)]].
 
-How to run a series of tests and generate graphs, check [[here|Generating graphs.]. (TODO)
+How to run a series of tests and generate graphs, check [[here|Generating graphs.]]. (TODO)
 
