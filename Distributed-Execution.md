@@ -11,4 +11,16 @@ The ./run_all.py program accepts this configuratation filename with the required
 
 Two files in the scripts directory give examples of how to run the experiments in the paper: scripts/aws/run_single.sh and scripts/aws/run_multi.sh. These are for single and multiple datacenter scenarios respectively. They encode the set of parameters that are ultimately delivered to ./run_all.py. To run in your environment you will need a host config as outlined above, it can be located at the default place of 'config/hosts.yml' or a custom location may be provided with the -hh paramater.
 
+In addition to the hosts file and the number of servers and replicas, other config files from the $janus/config are required.
+
+Consider the following command line:
+    
+    ./run_all.py -hh config/hosts-local.yml -s '1:4:1' -c '1:3:1' -r '3' -cc config/rw.yml -cc config/client_closed.yml -cc config/brq.yml -b rw_benchmark -m brq:brq --allow-client-overlap testing
+
+Where config/hosts-local.yml contains the following:
+    host:
+        localhost: localhost
+    
+This command specifies that we want to 1 to 3 shards with a replication level of 3 and 1 to 2 clients. We will run the Read/Write workload (1 key update) with the janus protocol (this is called brq for historical reasons). This gives a total of 6 separate experiments. One can specify multiple -cc <config-file> arguments, which will get aggregated together as one config file. An example config file, 'config/sample.yml', is located in the config dir; or different options can be combined with multiple -cc options. The run_all.py script will generate a yaml file in $janus/tmp directory (with 'final' in the name) that can be used for debugging.
+
 The scripts to build an aws environment, scripts/deploy_single.sh and scripts/deploy_multi.sh, will automatically generate the hosts file for the created ec2 instances.
