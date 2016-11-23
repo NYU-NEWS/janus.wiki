@@ -1,3 +1,5 @@
+We assume $janus is the root of this source repository.
+
 The $janus/run_all.py file is the entry point for the distributed tests. Before this script can be used a configuration file describing the nodes in the cluster must be created.
 
 To use run_all.py, a yaml file containing the nodes in the cluster should be provided. An example is below:
