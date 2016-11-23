@@ -1,4 +1,4 @@
-The $janus/run_all.py file is the entry point for the distributed tests. Before this script can be used a configuration file describing the nodes in the cluster must be created. As a convienence we have already defined such files for common testing cases on localhost; an example of this is the 3c3s3r.yml in the config directory.
+The $janus/run_all.py file is the entry point for the distributed tests. Before this script can be used a configuration file describing the nodes in the cluster must be created.
 
 To use run_all.py, a yaml file containing the nodes in the cluster should be provided. An example is below:
 
