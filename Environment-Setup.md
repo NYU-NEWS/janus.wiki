@@ -1,22 +1,28 @@
 ## Build on an outdated Linux distribution
 
-Sometimes you need to build on a testbed which are equipped with older systems such as Ubuntu 14.04 or Ubuntu 12.04. You can try Linuxbrew to install newer packages such as boost and yaml-cpp. Just remember to update the LD_LIBRARY_PATH to let the binary find the correct link path.
+Sometimes you need to build on a testbed which are equipped with older systems such as Ubuntu 14.04. You can try Linuxbrew to install newer packages such as boost and yaml-cpp.
 
-
-```
-brew install python
-brew install boost
-brew install yaml-cpp
-brew install openssh
-```
-
-Add the following to ~/.bashrc (or ~/.bash_profile if it does not work)
-
+Remember to add the following to ~/.bash_profile (or ~/.bashrc if it does not work)
 ```
 export PATH="/home/shuai/.linuxbrew/bin:$PATH"
 export MANPATH="/home/shuai/.linuxbrew/share/man:$MANPATH"
 export INFOPATH="/home/shuai/.linuxbrew/share/info:$INFOPATH"
 export LD_LIBRARY_PATH="/home/shuai/.linuxbrew/lib:$LD_LIBRARY_PATH"
+```
+
+Install the needed package
+```
+brew install python
+brew install boost
+brew install yaml-cpp
+brew install openssh
+brew install gperftools
+```
+
+Compile and run tests
+```
+./waf configure build -t
+./test_run.py
 ```
 
 ## Select python version on newer systems
