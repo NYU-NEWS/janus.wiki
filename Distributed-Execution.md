@@ -17,7 +17,7 @@ In addition to the hosts file and the number of servers and replicas, other conf
 
 Consider the following command line:
 
-    ./run_all.py -hh config/hosts-local.yml -s '1:4:1' -c '1:3:1' -r '3' -cc config/rw.yml -cc config/client_closed.yml -cc config/brq.yml -b rw_benchmark -m brq:brq --allow-client-overlap testing
+    ./run_all.py -hh config/hosts-local.yml -s '1:4:1' -c '1:3:1' -r '3' -cc config/rw.yml -cc config/client_closed.yml -cc config/brq.yml -b rw -m brq:brq --allow-client-overlap testing
 
 Where $janus/config/hosts-local.yml contains the following:
     
